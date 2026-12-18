@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "builtAt": "2026-12-17T01:49:56.420Z",
-  "bundleFile": "aether-ota-bundle-1.4.0.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.4.0.zip",
-  "sizeBytes": 1456691,
-  "notes": "JARVIS v1.4.0 — Orbe cristalino fotorrealista, voz y personalidad naturales (ritmo calmado), motor offline Hey JARVIS y corrección de versiones OTA."
+  "version": "1.5.0",
+  "builtAt": "2026-12-18T20:13:57.462Z",
+  "bundleFile": "aether-ota-bundle-1.5.0.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.5.0.zip",
+  "sizeBytes": 1457053,
+  "notes": "JARVIS v1.5.0 — Escucha «Hey JARVIS» en segundo plano con captura completa y respuesta en streaming, voz más humana y rápida en tiempo real."
 }
