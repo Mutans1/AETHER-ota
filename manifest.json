@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
-  "builtAt": "2026-12-18T20:13:57.462Z",
-  "bundleFile": "aether-ota-bundle-1.5.0.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.5.0.zip",
-  "sizeBytes": 1457053,
-  "notes": "JARVIS v1.5.0 — Escucha «Hey JARVIS» en segundo plano con captura completa y respuesta en streaming, voz más humana y rápida en tiempo real."
+  "version": "1.6.0",
+  "builtAt": "2026-12-20T18:35:15.810Z",
+  "bundleFile": "aether-ota-bundle-1.6.0.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.6.0.zip",
+  "sizeBytes": 1458014,
+  "notes": "JARVIS v1.6.0 — Conexiones precalentadas (voz ~3x más rápida al arrancar), audio continuo sin pausas robóticas, modo voz manos libres y escucha mejorada."
 }
