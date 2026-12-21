@@ -1,8 +1,8 @@
 {
-  "version": "2.1.0",
-  "builtAt": "2026-12-21T20:46:12.938Z",
-  "bundleFile": "aether-ota-bundle-2.1.0.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-2.1.0.zip",
-  "sizeBytes": 1474728,
-  "notes": "JARVIS v2.1.0 — Widget flotante con esfera líquida (texto, voz, ver y controlar pantalla/apps) en PC y Android + corrección del error captureScreen en binarios antiguos."
+  "version": "2.2.0",
+  "builtAt": "2026-12-21T21:35:22.598Z",
+  "bundleFile": "aether-ota-bundle-2.2.0.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-2.2.0.zip",
+  "sizeBytes": 1476958,
+  "notes": "JARVIS v2.2.0 — Esfera flotante 100% sin fondo, Liquid Glass translúcido en toda la app y menú flotante, y visión/control de pantalla en tiempo real."
 }
