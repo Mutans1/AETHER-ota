@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0",
-  "builtAt": "2026-12-21T20:25:28.316Z",
-  "bundleFile": "aether-ota-bundle-2.0.0.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-2.0.0.zip",
-  "sizeBytes": 1469749,
-  "notes": "JARVIS v2.0.0 — Modo Asistente General y de Ventas (CRM, catálogo, cotizador con IGV y WhatsApp) + Visión y Control real de pantalla en PC y Android."
+  "version": "2.1.0",
+  "builtAt": "2026-12-21T20:46:12.938Z",
+  "bundleFile": "aether-ota-bundle-2.1.0.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-2.1.0.zip",
+  "sizeBytes": 1474728,
+  "notes": "JARVIS v2.1.0 — Widget flotante con esfera líquida (texto, voz, ver y controlar pantalla/apps) en PC y Android + corrección del error captureScreen en binarios antiguos."
 }
