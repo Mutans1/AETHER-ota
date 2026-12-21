@@ -1,8 +1,8 @@
 {
-  "version": "1.7.2",
-  "builtAt": "2026-12-21T15:11:13.656Z",
-  "bundleFile": "aether-ota-bundle-1.7.2.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.7.2.zip",
-  "sizeBytes": 1459190,
-  "notes": "JARVIS v1.7.2 — Nuevo botón rápido para silenciar o activar la voz de JARVIS en cualquier momento."
+  "version": "2.0.0",
+  "builtAt": "2026-12-21T20:25:28.316Z",
+  "bundleFile": "aether-ota-bundle-2.0.0.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-2.0.0.zip",
+  "sizeBytes": 1469749,
+  "notes": "JARVIS v2.0.0 — Modo Asistente General y de Ventas (CRM, catálogo, cotizador con IGV y WhatsApp) + Visión y Control real de pantalla en PC y Android."
 }
