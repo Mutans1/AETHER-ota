@@ -1,8 +1,8 @@
 {
-  "version": "1.7.0",
-  "builtAt": "2026-12-21T14:19:52.316Z",
-  "bundleFile": "aether-ota-bundle-1.7.0.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.7.0.zip",
-  "sizeBytes": 1458770,
-  "notes": "JARVIS v1.7.0 — Failover automático ante modelos NVIDIA degradados (Nemotron 3.5 Super/Lightning), ventana limpia sin botones que tapen el menú y esfera cristalina mucho más grande."
+  "version": "1.7.1",
+  "builtAt": "2026-12-21T14:54:53.769Z",
+  "bundleFile": "aether-ota-bundle-1.7.1.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.7.1.zip",
+  "sizeBytes": 1458957,
+  "notes": "JARVIS v1.7.1 — Menú superior derecho siempre libre incluso en ejecutables anteriores actualizados por OTA, y ventana Windows sin barra de botones."
 }
