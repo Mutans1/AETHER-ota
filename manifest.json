@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
-  "builtAt": "2026-12-21T14:54:53.769Z",
-  "bundleFile": "aether-ota-bundle-1.7.1.zip",
-  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.7.1.zip",
-  "sizeBytes": 1458957,
-  "notes": "JARVIS v1.7.1 — Menú superior derecho siempre libre incluso en ejecutables anteriores actualizados por OTA, y ventana Windows sin barra de botones."
+  "version": "1.7.2",
+  "builtAt": "2026-12-21T15:11:13.656Z",
+  "bundleFile": "aether-ota-bundle-1.7.2.zip",
+  "bundleUrl": "https://raw.githubusercontent.com/Mutans1/AETHER-ota/main/aether-ota-bundle-1.7.2.zip",
+  "sizeBytes": 1459190,
+  "notes": "JARVIS v1.7.2 — Nuevo botón rápido para silenciar o activar la voz de JARVIS en cualquier momento."
 }
